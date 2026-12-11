@@ -3,3 +3,5 @@ obj/
 .vs/
 *.user
 sav.db
+publication/
+*.zip
